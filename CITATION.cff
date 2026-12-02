@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for: A Band-Aid for Correlation Peaks in Portfolio Optimization: Gerber Statistics as an Implicit Heteroskedasticity Correction"
+authors:
+  - family-names: Park
+    given-names: Sahong
+    orcid: "https://orcid.org/0009-0004-7532-4517"
+    affiliation: "Division of Finance & AI, Hankuk University of Foreign Studies"
+  - family-names: Kong
+    given-names: Hyeongwoo
+    orcid: "https://orcid.org/0000-0002-8226-280X"
+    affiliation: "Division of Finance & AI, Hankuk University of Foreign Studies"
+  - family-names: Kim
+    given-names: Woo Chang
+    orcid: "https://orcid.org/0000-0001-8385-9598"
+    affiliation: "Department of Industrial & Systems Engineering, Korea Advanced Institute of Science and Technology (KAIST)"
+repository-code: "https://github.com/ripepersimmon/bandaid-PO"
+license: MIT
+version: 1.0.0
