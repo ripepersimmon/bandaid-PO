@@ -1,0 +1,13 @@
+# Whitelist: only the files below are tracked. data/ and out/ hold files derived from licensed WRDS data,
+# and the other folders hold the manuscript, notes and scratch work.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/adv.py
+!/mgs_highcorr.py
+!/realdata.py
+!/burst_table.py
+!/wrds_run.py
+!/adv_report.sh
+!/reproduce.sh
